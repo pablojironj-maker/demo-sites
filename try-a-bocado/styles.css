@@ -1,5 +1,6 @@
 /* The look of the catering website: a dark night and one warm lamp.
    Four colours: night, a slightly lighter night for cards, bone for words (and a quieter bone), amber only for what can be tapped. */
+@font-face{font-family:"Onest";font-weight:400 600;font-display:swap;src:url(fonts/onest.woff2) format("woff2")}@font-face{font-family:"Young Serif";font-weight:400;font-display:swap;src:url(fonts/young-serif.woff2) format("woff2")}
 :root{--night:#12100d;--card:#1b1814;--bone:#f1eae0;--quiet:#b5aa9b;--line:#38322a;--amber:#e0a04a;--big:"Young Serif",Georgia,serif;--text:"Onest",system-ui,sans-serif;--r:6px;--pad:clamp(20px,7.8vw,112px);--gap:clamp(88px,9.4vw,144px);--ease:cubic-bezier(.2,.7,.2,1)}
 *,*::before,*::after{box-sizing:border-box}
 html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%;color-scheme:dark}
@@ -91,6 +92,10 @@ p{text-wrap:pretty}a{color:inherit}
 .hero .shot{animation:lamp 2.2s var(--ease) both}.say>*{animation:arrive .9s var(--ease) both}.say>:nth-child(2){animation-delay:.12s}.say>:nth-child(3){animation-delay:.24s}.say>:nth-child(4){animation-delay:.34s}.cursor{animation:blink 1.1s steps(2,jump-none) infinite}.md,.mo:not(.mo5),.mg{animation:pop .4s var(--ease) both}
 @supports(animation-timeline:view()){.plate img{animation:set linear both;animation-timeline:view();animation-range:entry 0% entry 85%}.board img{animation:turn linear both;animation-timeline:view()}.title h2,.how h2,.contact h2,.tell h3{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}.how li::after{animation:draw linear both;animation-timeline:view();animation-range:entry 0% entry 100%}.how figure img{animation:near linear both;animation-timeline:view()}.contact .shot{animation:lights linear both;animation-timeline:view();animation-range:entry 20% entry 90%}.top{animation:bar linear both;animation-timeline:scroll();animation-range:0 140px}}}
 @keyframes lamp{from{opacity:0;transform:scale(1.05)}}@keyframes arrive{from{opacity:0;transform:translateY(16px)}}@keyframes blink{from{opacity:1}to{opacity:0}}@keyframes pop{from{opacity:0}}@keyframes set{from{opacity:.15;transform:scale(1.07)}}@keyframes turn{from{transform:rotate(-9deg)}to{transform:rotate(0)}}@keyframes rise{from{opacity:.25;transform:translateY(22px)}}@keyframes draw{from{transform:scaleX(0)}}@keyframes near{from{transform:scale(1.08)}to{transform:scale(1)}}@keyframes lights{from{opacity:.12}}@keyframes bar{from{background:transparent;backdrop-filter:blur(0)}}
+
+
+/* The page for links that do not exist */
+.lost{min-height:100svh;display:grid;place-items:center;padding:40px 24px}.lost main{display:grid;gap:44px;width:min(100%,560px)}.lost div{display:grid;gap:14px;justify-items:start}.lost h1,.lost h2{font-size:clamp(34px,7vw,52px);line-height:1.08}.lost p{color:var(--quiet)}
 
 /* Made by build.mjs: which message fits which taps. Browsers without :has() keep the plain one. */
 .links a,.links [class^=y],.mo,.mg,.md,.like{display:none}.links a.o5.g0{display:flex}.mo5{display:inline}
