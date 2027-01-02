@@ -90,6 +90,18 @@ p{text-wrap:pretty}a{color:inherit}
 .means{color:var(--bone);font:400 clamp(23px,2vw,29px)/1.25 var(--big);letter-spacing:-.02em;text-wrap:balance}
 @media(min-width:900px){.foot{grid-template-columns:1fr auto}.sign,.means{grid-column:1/-1}}
 
+/* Liquid glass, after the "Liquid Glass Button" by designali-in (21st.dev) that the owner picked, rebuilt without scripts: a clear body, a rim that catches the light, a little growth under the mouse. Amber stays for the one thing to tap first. */
+:root{--rim:inset 3px 3px .5px -3.5px rgb(255 244 226/.35),inset -3px -3px .5px -3.5px rgb(255 244 226/.9),inset 1px 1px 1px -.5px rgb(255 244 226/.6),inset -1px -1px 1px -.5px rgb(255 244 226/.6),inset 0 0 6px 5px rgb(255 244 226/.07),inset 0 0 2px 2px rgb(255 244 226/.05),0 2px 10px rgb(0 0 0/.28)}
+.go,.links a,.reach,.sizes span{border-radius:999px}
+.go,.links a{box-shadow:inset 1px 1px 1px -.5px rgb(255 255 255/.75),inset -1px -1px 1px -.5px rgb(255 255 255/.5),inset 0 0 7px 4px rgb(255 255 255/.16),0 2px 12px rgb(224 160 74/.16);transition:background-color .2s,color .2s,box-shadow .2s,scale .3s var(--ease)}
+.ghost,.ghost:hover,.reach,.reach:hover,.sizes span,.sizes label:hover span{background:rgb(40 34 27/.34);box-shadow:var(--rim);-webkit-backdrop-filter:blur(5px) saturate(1.5);backdrop-filter:blur(5px) saturate(1.5)}
+.ghost:hover,.reach:hover,.sizes label:hover span{background:rgb(92 79 62/.4)}
+.mark,.dish:hover .mark{background:rgb(28 24 19/.6);box-shadow:var(--rim);-webkit-backdrop-filter:blur(5px) saturate(1.5);backdrop-filter:blur(5px) saturate(1.5)}.dish:has(:checked) .mark{background:var(--amber)}
+.sizes input:checked+span,.sizes label:hover input:checked+span,main:has(#d1:checked) .add{background:var(--amber);color:var(--night);box-shadow:inset 1px 1px 1px -.5px rgb(255 255 255/.75),inset -1px -1px 1px -.5px rgb(255 255 255/.5),inset 0 0 7px 4px rgb(255 255 255/.16)}
+.reach,.sizes span{transition:background-color .2s,color .2s,box-shadow .2s,scale .3s var(--ease)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.go:hover,.links a:hover,.reach:hover,.sizes label:hover span{scale:1.035}}.go:active,.links a:active,.reach:active{scale:.985}
+@media(max-width:699px){.say .go{background:rgb(40 34 27/.34);box-shadow:var(--rim)}}
+
 /* Movement that whispers: the lamp comes on, plates are set down, lines draw themselves. Nothing jumps, and people who ask for less movement get none. */
 @media(prefers-reduced-motion:no-preference){
 .hero .shot{animation:lamp 2.2s var(--ease) both}.say>*{animation:arrive .9s var(--ease) both}.say>:nth-child(2){animation-delay:.12s}.say>:nth-child(3){animation-delay:.24s}.say>:nth-child(4){animation-delay:.34s}.cursor{animation:blink 1.1s steps(2,jump-none) infinite}.md,.mo:not(.mo5),.mg{animation:pop .4s var(--ease) both}
